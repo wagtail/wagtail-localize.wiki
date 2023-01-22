@@ -16,7 +16,7 @@
 <summary>CLI</summary>
 
 ```bash
-sourve .venv/bin/activate
+source .venv/bin/activate
 make messages
 sh scripts/fetch-translations.sh
 make compile-messages
