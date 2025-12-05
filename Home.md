@@ -9,8 +9,8 @@
 - update changelog
 - update readme with Django/Wagtail
 - update version
-- `npm run build`
-- pypi build `flit build`, `flit publish`
+- create a `stable/MAJOR.MINOR.x` branch if the release change a major or minor version
+- create new release in GitHub, with the version tag on the given branch
 
 <details>
 <summary>CLI</summary>
@@ -20,9 +20,5 @@ source .venv/bin/activate
 make messages
 sh scripts/fetch-translations.sh
 make compile-messages
-
-npm run build
-flit build
-flit publish
 ```
 </details>
